@@ -1,6 +1,19 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono,Saira,Raleway,Inter } from "next/font/google";
+
 import "./globals.css";
 
+const inter = Inter({
+  variable : "--font-Inter",
+  subsets : ["latin"],
+});
+const raleway = Raleway({
+  variable : "--font-Raleway",
+  subsets: ["latin"],
+});
+const saira = Saira({
+  variable : "--font-Saira",
+  subsets: ["latin"],
+});
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -20,7 +33,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${saira.variable} ${raleway.variable} ${inter.variable} antialiased`}
       >
         {children}
       </body>
